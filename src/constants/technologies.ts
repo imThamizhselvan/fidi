@@ -1,0 +1,26 @@
+import type { Technology } from '@/types'
+
+export const technologies: Technology[] = [
+  { name: 'Python', category: 'languages' },
+  { name: 'TypeScript', category: 'languages' },
+  { name: 'Rust', category: 'languages' },
+  { name: 'TensorFlow', category: 'frameworks' },
+  { name: 'PyTorch', category: 'frameworks' },
+  { name: 'LangChain', category: 'frameworks' },
+  { name: 'Hugging Face', category: 'frameworks' },
+  { name: 'FastAPI', category: 'frameworks' },
+  { name: 'Next.js', category: 'frameworks' },
+  { name: 'React', category: 'frameworks' },
+  { name: 'OpenAI', category: 'platforms' },
+  { name: 'Anthropic', category: 'platforms' },
+  { name: 'AWS', category: 'platforms' },
+  { name: 'Google Cloud', category: 'platforms' },
+  { name: 'Azure', category: 'platforms' },
+  { name: 'Vercel', category: 'platforms' },
+  { name: 'Docker', category: 'tools' },
+  { name: 'Kubernetes', category: 'tools' },
+  { name: 'Pinecone', category: 'tools' },
+  { name: 'ChromaDB', category: 'tools' },
+  { name: 'Redis', category: 'tools' },
+  { name: 'PostgreSQL', category: 'tools' },
+]

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111118" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1a1a2e" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Title -->
+  <text x="400" y="60" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="bold" opacity="0.9">Multi-Agent System</text>
+  <!-- Triangle connecting lines -->
+  <line x1="300" y1="160" x2="500" y2="160" stroke="#7c3aed" stroke-width="1.5" opacity="0.5"/>
+  <line x1="500" y1="160" x2="400" y2="340" stroke="#00d4ff" stroke-width="1.5" opacity="0.5"/>
+  <line x1="400" y1="340" x2="300" y2="160" stroke="#7c3aed" stroke-width="1.5" opacity="0.5"/>
+  <!-- Circle 1 - top left -->
+  <circle cx="300" cy="160" r="40" fill="none" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="300" y="155" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Agent</text>
+  <text x="300" y="172" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="12">A</text>
+  <!-- Circle 2 - top right -->
+  <circle cx="500" cy="160" r="40" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="500" y="155" text-anchor="middle" fill="#7c3aed" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Agent</text>
+  <text x="500" y="172" text-anchor="middle" fill="#7c3aed" font-family="Arial, sans-serif" font-size="12">B</text>
+  <!-- Circle 3 - bottom -->
+  <circle cx="400" cy="340" r="40" fill="none" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="400" y="335" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Agent</text>
+  <text x="400" y="352" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="12">C</text>
+</svg>

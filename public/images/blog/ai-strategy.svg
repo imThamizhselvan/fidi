@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111118" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1a1a2e" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Title -->
+  <text x="400" y="55" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="bold" opacity="0.9">AI Strategy</text>
+  <!-- Central brain circle -->
+  <circle cx="400" cy="220" r="65" fill="none" stroke="#00d4ff" stroke-width="2.5"/>
+  <text x="400" y="216" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="18" font-weight="bold">Brain</text>
+  <text x="400" y="236" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="12">Strategy</text>
+  <!-- Dashed line to top-right -->
+  <line x1="452" y1="178" x2="560" y2="120" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.6"/>
+  <circle cx="585" cy="105" r="30" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="585" y="110" text-anchor="middle" fill="#7c3aed" font-family="Arial, sans-serif" font-size="11">Vision</text>
+  <!-- Dashed line to bottom-right -->
+  <line x1="452" y1="262" x2="560" y2="340" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.6"/>
+  <circle cx="585" cy="355" r="30" fill="none" stroke="#7c3aed" stroke-width="2"/>
+  <text x="585" y="360" text-anchor="middle" fill="#7c3aed" font-family="Arial, sans-serif" font-size="11">Data</text>
+  <!-- Dashed line to left -->
+  <line x1="335" y1="230" x2="240" y2="240" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.6"/>
+  <circle cx="210" cy="242" r="30" fill="none" stroke="#00d4ff" stroke-width="2"/>
+  <text x="210" y="247" text-anchor="middle" fill="#00d4ff" font-family="Arial, sans-serif" font-size="11">Goals</text>
+</svg>
