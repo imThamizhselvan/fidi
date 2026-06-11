@@ -67,4 +67,37 @@ export const services: Service[] = [
       'Team training & enablement',
     ],
   },
+  {
+    icon: 'PenTool',
+    title: 'UI/UX Design',
+    description: 'Great UX is critical to successful projects, memorable brands and happy users. We provide user experience design services to businesses large and small.',
+    features: [
+      'Research & prototyping',
+      'UI/UX design',
+      'Visual design',
+      'Branding',
+    ],
+  },
+  {
+    icon: 'Globe',
+    title: 'Web Development',
+    description: 'Developing responsive websites with complete content control and scalability. From mobile apps to core business systems, we build reliable, scalable custom software.',
+    features: [
+      'React, Vue & Angular',
+      'Gatsby (official partner)',
+      'HTML, CSS, Sass & JavaScript',
+      'CMS & content control',
+    ],
+  },
+  {
+    icon: 'Smartphone',
+    title: 'Mobile Development',
+    description: 'Developing iOS and Android apps for smartphones and tablets with great attention to design.',
+    features: [
+      'Flutter',
+      'React Native',
+      'Kotlin & Java',
+      'Native Android & iOS',
+    ],
+  },
 ]

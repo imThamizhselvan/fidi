@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Cpu, FlaskConical, Workflow, BrainCircuit, Database, MessageSquare, ArrowRight, CheckCircle2 } from 'lucide-react'
+import { Cpu, FlaskConical, Workflow, BrainCircuit, Database, MessageSquare, PenTool, Globe, Smartphone, ArrowRight, CheckCircle2 } from 'lucide-react'
 import { services } from '@/constants/services'
 import { Section } from '@/components/layout/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
@@ -13,16 +13,19 @@ const iconMap: Record<string, React.ReactNode> = {
   Cpu: <Cpu size={32} />,
   MessageSquare: <MessageSquare size={32} />,
   BrainCircuit: <BrainCircuit size={32} />,
+  PenTool: <PenTool size={32} />,
+  Globe: <Globe size={32} />,
+  Smartphone: <Smartphone size={32} />,
 }
 
-const colors = ['#00d4ff', '#7c3aed', '#FFB300', '#34D7FF', '#FF699B', '#C58CFF']
+const colors = ['#00d4ff', '#7c3aed', '#FFB300', '#34D7FF', '#FF699B', '#C58CFF', '#FF699B', '#34D7FF', '#7c3aed']
 
 export function Services() {
   return (
     <Section id="services" background="dots">
       <SectionHeading
         title="What We Do"
-        subtitle="End-to-end AI services designed to accelerate your business transformation"
+        subtitle="From mobile apps to core business systems, we develop reliable, scalable custom software and AI solutions to help you succeed"
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

@@ -3,6 +3,7 @@ import {
   BrainCircuit, Database, Workflow, FlaskConical, MessageSquare, Cpu,
   ArrowRight, Layers, Network, Zap, Search, FileText, Bot,
   GitBranch, Shield, BarChart3, Sparkles, CheckCircle2,
+  PenTool, Globe, Smartphone, Palette, MonitorSmartphone, Rocket,
 } from 'lucide-react'
 import { GlassCard } from '@/components/ui/GlassCard'
 import { GradientOrb } from '@/components/backgrounds/GradientOrb'
@@ -203,6 +204,86 @@ const services: ServiceData[] = [
       </div>
     ),
   },
+  {
+    icon: <PenTool size={40} />,
+    title: 'UI/UX Design',
+    description: 'Great UX is critical to successful projects, memorable brands and happy users. Fidisys provides user experience design services to businesses large and small — from research and prototyping to complete visual identity and branding.',
+    capabilities: ['Research', 'UI/UX design', 'Visual design', 'Branding', 'Prototyping'],
+    techStack: ['Figma', 'Sketch', 'Adobe XD', 'Framer'],
+    color: '#FF699B',
+    illustration: (
+      <div className="relative w-full h-full flex items-center justify-center">
+        <div className="relative">
+          <div className="w-32 h-24 rounded-xl bg-pink-500/10 border border-pink-500/20 p-3 flex flex-col gap-2">
+            <div className="h-2 w-20 rounded bg-pink-500/30" />
+            <div className="h-2 w-14 rounded bg-pink-500/20" />
+            <div className="flex-1 rounded bg-pink-500/10 flex items-center justify-center">
+              <Palette size={20} className="text-pink-400/60" />
+            </div>
+          </div>
+          <div className="absolute -bottom-3 -right-6 w-12 h-12 rounded-xl bg-accent-purple/15 border border-accent-purple/25 flex items-center justify-center">
+            <PenTool size={18} className="text-accent-purple/70" />
+          </div>
+          <div className="absolute -top-3 -left-6 w-12 h-12 rounded-full bg-accent-blue/10 border border-accent-blue/20 flex items-center justify-center">
+            <Sparkles size={18} className="text-accent-blue/60" />
+          </div>
+        </div>
+      </div>
+    ),
+  },
+  {
+    icon: <Globe size={40} />,
+    title: 'Web Development',
+    description: 'Developing responsive websites with complete content control and scalability. As an official Gatsby partner, we build performance into every site by leveraging the latest web technologies such as React and GraphQL.',
+    capabilities: ['Responsive web development', 'CMS & complete content control', 'Performance & scalability', 'Static site generation with Gatsby', 'Progressive web apps'],
+    techStack: ['HTML', 'CSS', 'JavaScript', 'Sass', 'ReactJS', 'Vue', 'Angular', 'Gatsby'],
+    color: '#34D7FF',
+    illustration: (
+      <div className="relative w-full h-full flex items-center justify-center">
+        <div className="w-44 h-32 rounded-xl bg-sky-500/10 border border-sky-500/20 overflow-hidden">
+          <div className="h-6 bg-sky-500/10 border-b border-sky-500/20 flex items-center gap-1.5 px-2.5">
+            <div className="w-2 h-2 rounded-full bg-sky-500/30" />
+            <div className="w-2 h-2 rounded-full bg-sky-500/30" />
+            <div className="w-2 h-2 rounded-full bg-sky-500/30" />
+          </div>
+          <div className="p-3 flex flex-col gap-2">
+            <div className="h-2 w-24 rounded bg-sky-500/30" />
+            <div className="h-2 w-32 rounded bg-sky-500/20" />
+            <div className="h-2 w-20 rounded bg-sky-500/20" />
+          </div>
+        </div>
+        <div className="absolute bottom-8 right-[18%] w-12 h-12 rounded-full bg-accent-blue/15 border border-accent-blue/25 flex items-center justify-center">
+          <Globe size={18} className="text-accent-blue/70" />
+        </div>
+      </div>
+    ),
+  },
+  {
+    icon: <Smartphone size={40} />,
+    title: 'Mobile Development',
+    description: 'Developing iOS and Android apps for smartphones and tablets with great attention to design. From paperless ordering apps to healthcare platforms, we ship mobile experiences users love.',
+    capabilities: ['iOS & Android development', 'Cross-platform apps', 'Tablet & smartphone experiences', 'App store deployment', 'Design-led development'],
+    techStack: ['Flutter', 'React Native', 'Kotlin', 'Java'],
+    color: '#C58CFF',
+    illustration: (
+      <div className="relative w-full h-full flex items-center justify-center gap-4">
+        <div className="w-20 h-36 rounded-2xl bg-purple-500/10 border border-purple-500/20 p-2.5 flex flex-col gap-2">
+          <div className="h-1.5 w-8 rounded bg-purple-500/30 mx-auto" />
+          <div className="flex-1 rounded-lg bg-purple-500/10 flex items-center justify-center">
+            <MonitorSmartphone size={20} className="text-purple-400/60" />
+          </div>
+          <div className="h-1.5 w-6 rounded bg-purple-500/20 mx-auto" />
+        </div>
+        <div className="w-20 h-36 rounded-2xl bg-accent-blue/10 border border-accent-blue/20 p-2.5 flex flex-col gap-2 translate-y-4">
+          <div className="h-1.5 w-8 rounded bg-accent-blue/30 mx-auto" />
+          <div className="flex-1 rounded-lg bg-accent-blue/10 flex items-center justify-center">
+            <Rocket size={20} className="text-accent-blue/60" />
+          </div>
+          <div className="h-1.5 w-6 rounded bg-accent-blue/20 mx-auto" />
+        </div>
+      </div>
+    ),
+  },
 ]
 
 const stagger = {
@@ -233,11 +314,11 @@ export function ServicesPage() {
           transition={{ duration: 0.6 }}
         >
           <h1 className="text-5xl md:text-6xl font-bold mb-6">
-            AI services you can{' '}
-            <span className="gradient-text text-glow">count on</span>
+            Technology services you can{' '}
+            <span className="gradient-text text-glow">count on</span> for your business needs
           </h1>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            End-to-end AI solutions — from strategy and prototyping to production deployment and beyond.
+            End-to-end AI, design, web, and mobile solutions — from strategy and prototyping to production deployment and beyond.
           </p>
         </motion.div>
       </section>
@@ -303,6 +384,30 @@ export function ServicesPage() {
           ))}
         </div>
       </motion.section>
+
+      {/* Gatsby Partnership */}
+      <section className="px-6 py-16 max-w-4xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
+          <GlassCard className="text-center py-12 px-8" hoverGlow>
+            <p className="text-sm uppercase tracking-wider text-gray-500 mb-3">
+              We are an official partner to
+            </p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              <span className="gradient-text">Gatsby</span>
+            </h2>
+            <p className="text-gray-400 leading-relaxed max-w-2xl mx-auto">
+              Gatsby is an open source, modern website framework that builds performance into
+              every site by leveraging the latest web technologies such as React and GraphQL.
+              We can be a valuable partner in your digital journey using Gatsby.
+            </p>
+          </GlassCard>
+        </motion.div>
+      </section>
 
       {/* CTA */}
       <section className="px-6 py-24 max-w-4xl mx-auto text-center">

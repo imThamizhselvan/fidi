@@ -8,7 +8,7 @@ export const teamMembers: TeamMember[] = [
   { name: 'Prasanth Kumar', role: 'Engineering' },
   { name: 'Raju Somu', role: 'Designer' },
   { name: 'Mohanapriya', role: 'Engineering' },
-  { name: 'Muni Pravallika', role: 'Engineering' },
+  { name: 'Muni Pravallika', role: 'HR' },
   { name: 'Manoj Ponugoti', role: 'Engineering' },
   { name: 'Siva Prajith', role: 'Engineering' },
   { name: 'Dinesh Natesh', role: 'Engineering' },

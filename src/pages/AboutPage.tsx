@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Youtube, Linkedin } from 'lucide-react'
+import { Youtube, Linkedin, Rocket } from 'lucide-react'
 import { stats } from '@/constants/company'
 import { AnimatedCounter } from '@/components/ui/AnimatedCounter'
 import { GlassCard } from '@/components/ui/GlassCard'
@@ -159,6 +159,48 @@ export function AboutPage() {
           </motion.div>
         </div>
       </section>
+
+      {/* StartAppShow */}
+      <section id="startappshow" className="px-6 py-16 max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              <span className="gradient-text">#StartAppShow</span>
+            </h2>
+            <p className="text-gray-400 leading-relaxed mb-6">
+              Our LinkedIn series featuring exciting and emerging apps and their stories
+              in the tech industry from across the world. Follow along to discover the
+              products and founders shaping what&apos;s next.
+            </p>
+            <a
+              href="https://www.linkedin.com/company/fidisys"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-accent-blue hover:text-white transition-colors"
+            >
+              <Linkedin size={20} />
+              Follow on LinkedIn
+            </a>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+          >
+            <GlassCard className="aspect-video flex items-center justify-center">
+              <Rocket size={64} className="text-accent-blue/30" />
+            </GlassCard>
+          </motion.div>
+        </div>
+      </section>
+
     </div>
   )
 }

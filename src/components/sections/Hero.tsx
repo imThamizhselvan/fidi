@@ -52,8 +52,9 @@ export function Hero() {
           variants={item}
           className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10"
         >
-          We help companies integrate AI, build intelligent prototypes, and design
-          automated workflows that drive real business outcomes.
+          Digital engineering. Exceptional user experience. We help companies
+          integrate AI, build intelligent prototypes, and design automated
+          workflows that drive real business outcomes.
         </motion.p>
 
         <motion.div variants={item} className="flex flex-col sm:flex-row gap-4 justify-center items-center">
