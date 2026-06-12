@@ -2,13 +2,18 @@ import { Link } from 'react-router-dom'
 import { navLinks } from '@/constants/navigation'
 import { services } from '@/constants/services'
 import { contactInfo, socialLinks } from '@/constants/company'
-import { Linkedin, Github, Twitter } from 'lucide-react'
+import { Linkedin, Github, Twitter, Facebook, Instagram, Youtube, Dribbble, BookOpen } from 'lucide-react'
 import logoSvg from '@/assets/logo.svg'
 
 const socialIcons: Record<string, React.ReactNode> = {
   LinkedIn: <Linkedin size={20} />,
-  GitHub: <Github size={20} />,
+  Facebook: <Facebook size={20} />,
+  Instagram: <Instagram size={20} />,
   Twitter: <Twitter size={20} />,
+  YouTube: <Youtube size={20} />,
+  GitHub: <Github size={20} />,
+  Medium: <BookOpen size={20} />,
+  Dribbble: <Dribbble size={20} />,
 }
 
 export function Footer() {
@@ -25,13 +30,14 @@ export function Footer() {
             <p className="mt-4 text-gray-400 text-sm leading-relaxed">
               Transforming businesses with intelligent AI solutions. From strategy to deployment, we help you harness the power of artificial intelligence.
             </p>
-            <div className="flex items-center gap-4 mt-6">
+            <div className="flex flex-wrap items-center gap-4 mt-6">
               {socialLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.url}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label={link.name}
                   className="text-gray-500 hover:text-accent-blue transition-colors"
                 >
                   {socialIcons[link.name]}

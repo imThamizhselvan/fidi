@@ -11,8 +11,13 @@ export const stats: CompanyStat[] = [
 
 export const socialLinks = [
   { name: 'LinkedIn', url: 'https://www.linkedin.com/company/fidisys' },
-  { name: 'GitHub', url: 'https://github.com/fidisys' },
+  { name: 'Facebook', url: 'https://www.facebook.com/fidisys' },
+  { name: 'Instagram', url: 'https://www.instagram.com/fidisys' },
   { name: 'Twitter', url: 'https://twitter.com/fidisysinc' },
+  { name: 'YouTube', url: 'https://www.youtube.com/channel/UCkw8oNfnBB23zci9XCzeoEA' },
+  { name: 'GitHub', url: 'https://github.com/fidisys' },
+  { name: 'Medium', url: 'https://medium.com/@fidisys' },
+  { name: 'Dribbble', url: 'https://dribbble.com/fidisys' },
 ]
 
 export const contactInfo = {
