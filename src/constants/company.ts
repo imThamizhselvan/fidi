@@ -19,6 +19,6 @@ export const contactInfo = {
   email: 'hello@fidisys.com',
   phone: '+91-7550043399',
   addresses: [
-    'Bangalore, Karnataka, India',
+    'Bangalore, India',
   ],
 }
